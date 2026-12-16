@@ -15,6 +15,7 @@ To detect drives automatically, MileView needs:
 
 * **Location: Always**, with **Precise Location** turned on.
 * **Motion & Fitness**.
+* **Background App Refresh**, for the whole iPhone and for MileView.
 * **Notifications**, so MileView can tell you when drive detection stops working.
 
 [More about drive detection](drive-detection-best-practices.md)

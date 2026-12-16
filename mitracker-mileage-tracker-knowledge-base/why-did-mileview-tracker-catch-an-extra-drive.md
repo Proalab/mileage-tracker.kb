@@ -20,7 +20,7 @@ Keep MileView signed in only on the iPhone you carry in the car. On the other iP
 
 ## Remove an extra drive from your log
 
-* **Mark it Personal.** Swipe the drive from the right in the **Drives** list: a full swipe marks it **Personal**. Personal drives stay in your log, but they are not business miles.
-* **Delete it.** Swipe the drive from the right and tap **Delete**, or open the drive, tap **…** and choose **Delete Drive**. A deleted drive is gone from your log and future reports, and this can't be undone.
+* **Mark it Personal.** Swipe the drive left in the **Drives** list: a full swipe marks it **Personal**. Personal drives stay in your log, but they are not business miles.
+* **Delete it.** Swipe the drive left and tap **Delete**, or open the drive, tap **…** and choose **Delete Drive**. A deleted drive is gone from your log and future reports, and this can't be undone.
 
 If extra or missed drives keep happening, check our [drive detection best practices](drive-detection-best-practices.md).
