@@ -1,5 +1,11 @@
 # What is MileView Mileage Tracker?
 
-MileView Mileage Tracker takes the hassle out of mileage tracking, making reimbursements and accounting a breeze! It automatically tracks your miles, spots your business trips, and helps you create tax-ready mileage logs with ease. No more guesswork or manual logging—MileView does the heavy lifting for you.&#x20;
+MileView is an automatic mileage tracker for iPhone. It records every drive in the background and turns your business miles into a mileage log for your tax deduction or mileage reimbursement.
 
-MileView Mileage Tracker, focuses on simplicity and accuracy, delivering crystal-clear mileage reports that are ready for tax season or reimbursements. Using cutting-edge tech, it’s designed for anyone who needs to track their miles—whether you're self-employed, a delivery driver, or out meeting clients. Save time and money while maximizing your deductions, all without the stress.
+* **Recorded on its own.** There's nothing to press before a trip. If MileView misses a drive, it spots the gap and asks you about it: one tap adds the drive.
+* **Business or personal.** Mark each drive in one tap, or save your places and working hours, and MileView sorts your drives for you.
+* **The log is ready.** Pick a period and get your mileage log as a PDF or CSV file.
+
+MileView is for everyone who drives for work: self-employed people who add up their business miles for the tax year, and employees who are reimbursed for driving their own car.
+
+One account works in the iPhone app and on the web: the app records your drives while you drive, and the web dashboard is for reviewing the month and building reports at your desk.
