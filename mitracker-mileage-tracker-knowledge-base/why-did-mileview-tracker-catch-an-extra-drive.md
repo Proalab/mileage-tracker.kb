@@ -1,27 +1,26 @@
 # Why did MileView Tracker catch an extra drive?
 
-Extra drives can happen for a few simple reasons, and here’s what might be causing it:
+MileView records a drive whenever your iPhone moves like a car. Most extra drives come from one of these reasons.
 
-## Logged into Multiple Devices
+## You were a passenger
 
-If you’re using the same MileView account on multiple devices (e.g., an iPhone and iPad, or an iPhone and Android), the app might get confused. Running the tracker on two devices simultaneously can create duplicate or phantom drives.
+A bus, a taxi or a friend's car looks the same to your iPhone as your own car, so MileView records these rides too.
 
-**Solution:**&#x20;
+**Solution:**
 
-Log out of one device or delete the app from it. If you need the app on both devices, use a different email to log in on the second device.
+Before a ride you don't need in your log, pause drive detection: on the **Drives** screen, tap the **Auto** button (top right) and choose **Pause**. When you're back behind the wheel, tap **Paused** and choose **Auto**. While detection is paused, MileView doesn't record drives and doesn't warn you about it.
 
-## Recently Moved
+## Your account is signed in on two iPhones
 
-WiFi base stations retain their old location even after moving to a new address. If you or someone nearby recently relocated, the old base station location could confuse the tracker into thinking a drive occurred when it didn’t. This issue typically resolves in about a week but can take longer.
+If the same MileView account is signed in on two iPhones and both are in the car, both of them record the drive, and it can show up in your log twice.
 
-**Solution:**&#x20;
+**Solution:**
 
-Speed up the location update by opening Apple Maps or Google Maps while connected to WiFi for a few hours. This helps the base station recalibrate to its new location.
+Keep MileView signed in only on the iPhone you carry in the car. On the other iPhone, open **Settings** > **Account** > **Sign Out**. If someone else drives with MileView too, they need their own account. [More](use-mileview-mileage-tracker-on-multiple-devices.md)
 
-## Improving Drive Detection
+## Remove an extra drive from your log
 
-If neither of the above applies, there might be a setup issue affecting drive detection. Check out our [Drive Detection Best Practices](drive-detection-best-practices.md) for tips on optimizing your device to avoid extra or missed drives.
+* **Mark it Personal.** Swipe the drive from the right in the **Drives** list: a full swipe marks it **Personal**. Personal drives stay in your log, but they are not business miles.
+* **Delete it.** Swipe the drive from the right and tap **Delete**, or open the drive, tap **…** and choose **Delete Drive**. A deleted drive is gone from your log and future reports, and this can't be undone.
 
-{% hint style="info" %}
-At MileView, we err on the side of caution by recording uncertain drives rather than discarding them to ensure you don’t lose important trips. If you suspect an issue, review the above steps to fine-tune your tracking experience.
-{% endhint %}
+If extra or missed drives keep happening, check our [drive detection best practices](drive-detection-best-practices.md).
