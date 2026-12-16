@@ -30,7 +30,7 @@ To detect drives automatically, MileView needs:
 | Limit | Value |
 | --- | --- |
 | Drives you can record | Unlimited |
-| Price | Free. [More](what-is-mileview-mileage-tracker/how-much-does-mileview-mileage-tracker-cost.md) |
+| Price | Free to download. [More](what-is-mileview-mileage-tracker/how-much-does-mileview-mileage-tracker-cost.md) |
 | Report formats | PDF and CSV |
 | Report language | The language of your tax country or English |
 
