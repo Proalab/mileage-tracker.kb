@@ -6,7 +6,7 @@
   * [How much does MileView Mileage Tracker cost?](what-is-mileview-mileage-tracker/how-much-does-mileview-mileage-tracker-cost.md)
   * [How many tracked routes can I have in the app?](what-is-mileview-mileage-tracker/how-many-tracked-routes-can-i-have-in-the-app.md)
   * [What languages does MileView support?](what-is-mileview-mileage-tracker/what-languages-does-mileview-support.md)
-* [How often do you update reimburesement rates?](how-often-do-you-update-reimburesement-rates.md)
+* [How often do you update reimbursement rates?](how-often-do-you-update-reimburesement-rates.md)
 * [How to contact us?](how-to-contact-us.md)
 * [Limits and requirements](limits-and-requirements.md)
 * [Use MileView Mileage Tracker on multiple devices](use-mileview-mileage-tracker-on-multiple-devices.md)

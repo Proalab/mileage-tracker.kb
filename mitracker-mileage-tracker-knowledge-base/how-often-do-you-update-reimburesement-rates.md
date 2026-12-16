@@ -1,11 +1,11 @@
-# How often do you update reimburesement rates?
+# How often do you update reimbursement rates?
 
-In MileView Mileage Tracker, we update reimbursement rates based on each country’s financial year and tax authority guidelines:
+We update the rates as soon as a country's tax authority publishes new ones. Most countries do it once a year, before their tax year starts.
 
-* **USA**: Updated when the IRS releases new rates, typically in December, with the new rates effective from the start of the year.
-* **Canada**: Rates are updated when the Canada Revenue Agency (CRA) publishes new guidelines, usually at the end of December for the upcoming year.
-* **European Countries**: Updated whenever individual tax agencies release new reimbursement rates, which vary by country.
-* **Australia**: Reimbursement rates are updated at the start of Australia’s financial year, typically in July, based on updates from the Australian Taxation Office (ATO).
-* **New Zealand**: Rates are updated when the Inland Revenue Department (IRD) releases new guidelines, which generally align with the country’s financial year starting in April.
+You don't need to update the app. New rates come from our servers, and MileView recalculates the amounts of your drives with them. Reports you've already filed or sent keep their amounts.
 
-We make sure to keep the app updated with the latest rates, so your mileage tracking is always compliant.
+To see the rates MileView uses, open **Settings** > **Units & Region** > **Tax Year & Rates**. The date under the rates shows when we last checked them.
+
+If a drive is dated after the latest rate we've checked, MileView shows **The rate isn't confirmed for this date yet**. The amount is updated when the new rate is out.
+
+[Which countries MileView has rates for](what-is-mileview-mileage-tracker/does-mileview-mileage-tracker-work-in-my-area.md)
