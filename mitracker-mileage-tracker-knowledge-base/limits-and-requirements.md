@@ -36,4 +36,4 @@ To detect drives automatically, MileView needs:
 
 ## Languages
 
-English and Spanish (Latin America). [More](what-is-mileview-mileage-tracker/what-languages-does-mileview-support.md)
+English, English (UK), French, German, Russian, Spanish (Latin America) and Ukrainian. [More](what-is-mileview-mileage-tracker/what-languages-does-mileview-support.md)
