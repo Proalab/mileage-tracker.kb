@@ -1,0 +1,64 @@
+---
+description: The Drives screen, the drive card, the map of the day and search
+---
+
+# Your drives: the Drives screen and the drive card
+
+## The Drives screen
+
+**Drives** is the first tab. From top to bottom, it shows:
+
+* A **banner** if something keeps MileView from recording, with **Fix in Settings** to fix it. [More](drive-detection-best-practices.md)
+* The drive being recorded right now, with its map and distance so far.
+* Drives your iPhone hasn't sent yet, marked **Not Sent** or **Processing**. You can classify them once they reach your account.
+* A **suggestion card**, when MileView can offer a rule for a place. [More](saved-places.md#let-mileview-suggest-a-place)
+* **Missed**: drives MileView found but didn't record. [More](missed-drives.md)
+* **Unclassified**: drives waiting for a category. Swipe right for **Business**, left for **Personal**. [More](drives-classification/README.md)
+* All your other drives, by day, newest first. Each day shows its distance and amount.
+
+Pull down to refresh. Tap the **Drives** tab again to jump to the top.
+
+## Find older drives
+
+* **Period** (calendar button at the top): **Last 7 Days**, **Last 30 Days**, **This Month**, **Last Month**, **Last Quarter**, or **Custom Range…**. **Jump to Date…** takes you to a day.
+* **Filter**: show only one category, for example **Business** or **Unclassified**.
+
+The row above the list says what you're looking at, with the totals of the period. Tap **Show All** to go back.
+
+The **Summary** tab opens a month the same way: tap the month.
+
+## Search
+
+Tap **Search** and type an address or a purpose name. MileView searches the last two years. Tap a drive to open it. Notes aren't searched in the app; on the [web dashboard](web-dashboard/drives.md#find-drives) they are.
+
+## The map of the day
+
+Tap a drive, or the map button next to a day, to see every drive of that day on the map. Each drive has its own color and number. Swipe the week at the top to go to another day.
+
+Tap a drive in the list or its line on the map to highlight it. You can make it **Business** or **Personal** and choose its purpose right there. Tap it again to open its card.
+
+The map buttons let you zoom, show your location and switch between **Standard** and **Satellite**.
+
+## The drive card
+
+The card shows the distance and the time of the drive, then:
+
+* **From** and **To**, and **Via** for a round trip.
+* The amount: **Deduction**, **Reimbursement** or another name, depending on your country. **≈** means it's an estimate: tap **ⓘ** to see why. [More](tax-questions-distance-to-work-and-fuel-prices.md)
+* **Business** or **Personal**. If a rule chose it, the card says which one, for example **Set by your working hours**.
+* **Purpose**. The other categories of your country, such as **Commute** or **Medical**, are in this list too.
+* **Always Business…** or **Always Personal…**: makes a rule for the start or the end of the drive. [More](drives-classification/automatic-drives-classification-and-classification-rules.md#a-rule-from-a-drive)
+* **Vehicle**, once you've added one. [More](vehicles.md)
+* **Notes**, **Parking** and **Tolls**. Tap **Done** to save. The line under parking and tolls says whether your country lets you add them to your total.
+* How the drive was recorded, for example **Matched to roads** or **Added manually · distance by route**.
+* **History**: every change to the drive, made in the app, on the web or by your rules.
+
+Each change is saved in your account right away, so you need an internet connection to classify or edit a drive.
+
+## Change the places or times of a drive
+
+Only for drives you added by hand: tap **…** > **Edit Drive**. The places and times of a recorded drive come from GPS and can't be changed. If they're wrong, delete the drive and [add it by hand](manual-drives.md).
+
+## Delete a drive
+
+Tap **…** > **Delete Drive**, or swipe the drive left in the list and tap **Delete**. Its route, distance and times are gone from your log and reports. This can't be undone.
