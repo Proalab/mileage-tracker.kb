@@ -20,6 +20,10 @@ On a computer, use the [web dashboard](web-dashboard/README.md) at [portal.milev
 [limits-and-requirements.md](limits-and-requirements.md)
 {% endcontent-ref %}
 
+{% content-ref url="glossary.md" %}
+[glossary.md](glossary.md)
+{% endcontent-ref %}
+
 {% content-ref url="how-to-contact-us.md" %}
 [how-to-contact-us.md](how-to-contact-us.md)
 {% endcontent-ref %}

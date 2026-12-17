@@ -9,6 +9,7 @@
 * [How often do you update reimbursement rates?](how-often-do-you-update-reimburesement-rates.md)
 * [How to contact us?](how-to-contact-us.md)
 * [Limits and requirements](limits-and-requirements.md)
+* [Glossary](glossary.md)
 * [Use MileView Mileage Tracker on multiple devices](use-mileview-mileage-tracker-on-multiple-devices.md)
 
 ## IPHONE APP
