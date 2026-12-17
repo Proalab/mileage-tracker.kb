@@ -14,6 +14,8 @@ Allow MileView:
 * **Motion & Fitness**. It helps MileView tell driving from walking and find drives the GPS missed.
 * **Notifications**, so MileView can tell you when drive detection stops working.
 
+<figure><img src=".gitbook/assets/iphone-drive-detection.png" alt="Settings, Drive Detection: Location Always and Precise, Motion & Fitness, Background App Refresh and Notifications, all checked" width="188"><figcaption><p>Drive Detection when everything is set</p></figcaption></figure>
+
 Also keep these turned on in the iPhone **Settings** app:
 
 * **Location Services** for the whole iPhone.

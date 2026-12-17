@@ -13,6 +13,8 @@ If MileView didn't record a drive, you can add it by hand.
 3. In **Starts**, set when the drive started. To set when it ended too, turn on **End Time** and set **Ends**.
 4. Tap **Save**.
 
+<figure><img src=".gitbook/assets/iphone-add-drive.png" alt="The Add Drive form with the two Place or Address fields, Starts and End Time" width="188"><figcaption><p>Add Drive</p></figcaption></figure>
+
 MileView counts the distance along the route. The drive card shows **Added manually · distance by route**.
 
 If the drive started and ended at the same place, for example a round trip from home, choose the place you went to in **Via**.

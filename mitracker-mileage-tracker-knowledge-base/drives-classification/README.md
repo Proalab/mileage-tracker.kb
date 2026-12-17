@@ -15,6 +15,8 @@ Some countries have more categories:
 
 Drives you haven't classified wait under **Unclassified** at the top of the **Drives** screen.
 
+<figure><img src="../.gitbook/assets/iphone-swipe-business.png" alt="A drive swiped right with the Business button showing" width="188"><figcaption><p>Swipe right for Business</p></figcaption></figure>
+
 * **Swipe** a drive right for **Business** or left for **Personal**. A message confirms it, for example **Marked Business**. Tap **Undo** to take it back, or **Purpose** to add a purpose. You can also shake your iPhone to undo.
 * **Open the drive** and choose **Business** or **Personal**, then a **Purpose** if you need one. The other categories of your country are under Personal.
 

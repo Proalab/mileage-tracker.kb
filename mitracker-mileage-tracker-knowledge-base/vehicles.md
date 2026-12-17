@@ -32,8 +32,10 @@ Open the vehicle and tap **Edit**. If you change something your rate depends on,
 
 Some reports need the odometer at the start and the end of your tax year, for example Schedule C in the United States.
 
+<figure><img src=".gitbook/assets/iphone-vehicle.png" alt="A vehicle with its details, Primary, and Start of year and End of year under 2026 Odometer" width="188"><figcaption><p>A vehicle and its odometer readings</p></figcaption></figure>
+
 1. Open the vehicle.
-2. Under **Odometer**, tap **Start of year** or **End of year**.
+2. Under the odometer of your tax year, for example **2026 Odometer**, tap **Start of year** or **End of year**.
 3. Type the number the odometer shows and tap **Done**.
 
 {% hint style="warning" %}

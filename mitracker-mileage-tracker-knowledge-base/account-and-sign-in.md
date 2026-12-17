@@ -14,6 +14,8 @@ There are no passwords. On the first screen, choose one of these:
 * **Sign in with Google**.
 * Type your **Email** and tap **Continue**. We email you a 6-digit code: type it, and MileView checks it on its own. No email? Check your spam folder, or tap **Resend Code** after a minute.
 
+<figure><img src=".gitbook/assets/iphone-sign-in.png" alt="The MileView sign-in screen with the Email field, Continue, Sign in with Apple and Sign in with Google" width="188"><figcaption><p>Sign in</p></figcaption></figure>
+
 The first time you sign in, MileView creates your account.
 
 {% hint style="info" %}

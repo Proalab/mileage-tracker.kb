@@ -16,6 +16,8 @@ description: The Drives screen, the drive card, the map of the day and search
 * **Unclassified**: drives waiting for a category. Swipe right for **Business**, left for **Personal**. [More](drives-classification/README.md)
 * All your other drives, by day, newest first. Each day shows its distance and amount.
 
+<figure><img src=".gitbook/assets/iphone-drives-unclassified.png" alt="The Drives screen with the Unclassified section and its drives" width="188"><figcaption><p>The Drives screen</p></figcaption></figure>
+
 Pull down to refresh. Tap the **Drives** tab again to jump to the top.
 
 ## Find older drives
@@ -52,6 +54,8 @@ The card shows the distance and the time of the drive, then:
 * **Notes**, **Parking** and **Tolls**. Tap **Done** to save. The line under parking and tolls says whether your country lets you add them to your total.
 * How the drive was recorded, for example **Matched to roads** or **Added manually · distance by route**.
 * **History**: every change to the drive, made in the app, on the web or by your rules.
+
+<figure><img src=".gitbook/assets/iphone-drive-card.png" alt="The drive card: start and end with their times, Business and Personal, Purpose and Vehicle" width="300"><figcaption><p>The drive card</p></figcaption></figure>
 
 Each change is saved in your account right away, so you need an internet connection to classify or edit a drive.
 

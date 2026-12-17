@@ -15,11 +15,15 @@ A mileage report is your mileage log for a period, as a PDF and a CSV file.
 5. If your country has a choice, choose the **Language** of the report.
 6. Tap **Create**.
 
+<figure><img src=".gitbook/assets/iphone-new-report.png" alt="New Report: Tax Report or Report for One Purpose, and the periods to choose from" width="188"><figcaption><p>New Report</p></figcaption></figure>
+
 MileView creates both files: the PDF and the CSV.
 
 ## What's in the report
 
 The PDF is a **Mileage Log** with a row for each drive: date, time, from, to, distance, category, purpose, vehicle, amount, parking, tolls and notes. The report also shows the totals. The CSV has the same drives, one row per drive, for a spreadsheet or your accountant.
+
+<figure><img src=".gitbook/assets/iphone-report.png" alt="A report with its totals by category, the PDF and CSV files and Mark as Filed with Tax Return" width="188"><figcaption><p>A report</p></figcaption></figure>
 
 **Before You File** lists what could make the report better, for example unclassified drives or a missing odometer reading. None of it stops you from filing the report.
 

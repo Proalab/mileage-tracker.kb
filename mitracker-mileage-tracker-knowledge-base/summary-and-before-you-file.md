@@ -15,6 +15,8 @@ The **Summary** tab shows what your drives add up to. At the top, choose the tax
 * **Before You File**: what's left to do for this year (see below).
 * **Reports**, with **New Report**. [More](mileage-reports.md)
 
+<figure><img src=".gitbook/assets/iphone-summary.png" alt="Summary for the year: deduction, drives and miles, shares of categories, months, Before You File and Reports" width="188"><figcaption><p>Summary for the year</p></figcaption></figure>
+
 ## Month
 
 The current month shows its totals and who classified its drives, for example "10 automatically · 4 by you · 2 left".
@@ -27,6 +29,8 @@ Earlier months are listed under it. Tap a month to see its drives, or touch and 
 ## Before You File
 
 Open **Summary** and tap **N Steps Before You File** (or **Before You Submit**, if your employer pays you back). The same row is at the end of **Unclassified** on the **Drives** screen.
+
+<figure><img src=".gitbook/assets/iphone-before-you-file.png" alt="Before You File with the odometer readings needed for the report" width="300"><figcaption><p>Before You File</p></figcaption></figure>
 
 It lists what would make your total exact and your report complete, with a button for each step:
 

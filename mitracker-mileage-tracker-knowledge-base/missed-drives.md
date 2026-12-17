@@ -10,6 +10,8 @@ Sometimes iOS doesn't let MileView record a drive, for example right after your 
 
 Open the **Drives** screen. Missed drives wait in the **Missed** section at the top, above **Unclassified**. Each one shows the day, the time and how long you drove, and where MileView thinks you went: **From**, **To**, and **Via** for a round trip.
 
+<figure><img src=".gitbook/assets/iphone-drives-missed.png" alt="Missed drives at the top of the Drives screen, each with From and To, Add Drive and Not a Drive" width="188"><figcaption><p>Missed drives on the Drives screen</p></figcaption></figure>
+
 A missed drive usually shows up a few minutes after you open MileView. While MileView is still checking it, you may see the banner **Driving Wasn't Recorded**.
 
 ## Add a missed drive

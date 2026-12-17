@@ -15,6 +15,8 @@ Tell MileView when you work, and drives within those hours get the category you 
 5. Tap **Done**.
 6. Repeat for each day you work.
 
+<figure><img src=".gitbook/assets/iphone-working-hours.png" alt="Working Hours: Classify Drives by These Hours turned on, and 7:00 AM to 6:00 PM Business on weekdays" width="188"><figcaption><p>Working hours</p></figcaption></figure>
+
 A day can have more than one stretch of hours, for example a morning and an evening shift. Hours of one day can't overlap. For a night shift past midnight, add the rest to the next day.
 
 Every change is saved right away. If unclassified drives of this tax year fit your new hours, MileView asks whether to classify them: tap **Apply**.

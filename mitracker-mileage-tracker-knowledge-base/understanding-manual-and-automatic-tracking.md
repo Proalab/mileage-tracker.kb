@@ -23,6 +23,8 @@ When you don't want MileView to record, for example on a ride as a passenger or 
 1. Tap **Auto-record** at the top right of the **Drives** screen.
 2. Choose **Pause**, then how long: **For 1 Hour**, **Until Tomorrow** or **Until I Turn It Back On**.
 
+<figure><img src=".gitbook/assets/iphone-pause-menu.png" alt="The Auto-record menu open on Pause with For 1 Hour, Until Tomorrow and Until I Turn It Back On" width="300"><figcaption><p>Pause options</p></figcaption></figure>
+
 The button shows **Paused**. While it's paused, MileView doesn't record drives, and driving during the pause doesn't show up later under **Missed**. If you drove while paused, a **Recording Is Paused** banner tells you how many times.
 
 To record again before the pause ends, tap **Paused** and choose **Auto-record**, or tap **Resume Auto-record** on the banner.
@@ -38,6 +40,8 @@ Use manual recording when you want a stretch of driving with many stops, such as
 1. On the **Drives** screen, tap **+** and choose **Start Recording**.
 2. Drive as usual. Stops don't end the recording. A panel above the tabs shows the time and the miles.
 3. When you're done, tap **Stop** on the panel, or **+** > **Stop Recording**.
+
+<figure><img src=".gitbook/assets/iphone-plus-menu.png" alt="The + menu on the Drives screen with Add Drive and Start Recording" width="300"><figcaption><p>The + menu</p></figcaption></figure>
 
 While it records, the drive at the top of the **Drives** screen shows **Shift**. After you stop, MileView goes back to detecting drives on its own. Starting a recording also turns off a pause.
 
