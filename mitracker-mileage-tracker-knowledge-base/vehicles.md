@@ -16,6 +16,8 @@ Open **Settings** > **Vehicles**.
 4. If your report needs it, turn on **Placed in service** and set the day you started using the vehicle for work.
 5. Tap **Done**.
 
+<figure><img src=".gitbook/assets/iphone-vehicle-needed.png" alt="A vehicle with the note Needed for tax in your country: Type" width="300"><figcaption><p>A field your country still needs</p></figcaption></figure>
+
 If this is your first vehicle and MileView recorded drives before you added it, MileView asks whether to assign them to it: tap **Assign**.
 
 ## The primary vehicle

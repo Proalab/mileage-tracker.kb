@@ -14,6 +14,8 @@ MileView works out the amount of each drive from your country's official rate. S
 * **A tax question isn't answered**, or your **distance to work** or **fuel price** isn't set. [More](../tax-questions-distance-to-work-and-fuel-prices.md)
 * **Your rate isn't chosen**, in countries with more than one rate.
 
+<div><figure><img src="../.gitbook/assets/iphone-approx-reason.png" alt="Tapping ⓘ next to ≈ €0.87: Estimated for an average vehicle. Add your vehicle details for the exact amount" width="300"><figcaption><p>Tap ⓘ to see why</p></figcaption></figure> <figure><img src="../.gitbook/assets/iphone-vehicle-needed.png" alt="A vehicle with the note Needed for tax in your country: Type" width="300"><figcaption><p>What the vehicle still needs</p></figcaption></figure></div>
+
 The **Summary** tab lists everything that's missing under **Before You File**, with a button for each. [More](../summary-and-before-you-file.md)
 
 ## The amount says Not Final

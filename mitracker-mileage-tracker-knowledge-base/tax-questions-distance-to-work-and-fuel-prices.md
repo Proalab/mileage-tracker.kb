@@ -12,6 +12,8 @@ Every change here asks to recalculate your amounts: tap **Save and Recalculate**
 
 **≈** next to an amount means it's an estimate: MileView used a typical value for something it doesn't know yet, such as your fuel price or your vehicle's details. Open the drive and tap **ⓘ** next to the amount to see why, with a link to the setting that makes it exact. The **Summary** tab lists everything that's missing under **Before You File**. [More](summary-and-before-you-file.md)
 
+<div><figure><img src=".gitbook/assets/iphone-approx-list.png" alt="A drive list in which one drive and the day total show ≈ before the amount" width="300"><figcaption><p>≈ before an amount</p></figcaption></figure> <figure><img src=".gitbook/assets/iphone-approx-reason.png" alt="Tapping ⓘ next to ≈ €0.87: Estimated for an average vehicle. Add your vehicle details for the exact amount" width="300"><figcaption><p>Tap ⓘ to see why</p></figcaption></figure></div>
+
 ## Tax Questions
 
 Some rules depend on a yes or no answer, for example "Are your business expenses covered by a flat-rate tax regime?" or "Are you entitled to the deduction for the distance to work?".
