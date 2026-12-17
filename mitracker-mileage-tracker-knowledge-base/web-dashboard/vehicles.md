@@ -12,6 +12,8 @@ Open **Setup** > **Vehicles**. Each vehicle shows its business distance and amou
 2. Fill in what you know: **Name**, **Make**, **Model**, **Year**, **Plate**, **Type** and **Fuel**. Fields marked **Needed for tax** are the ones your country's rate or report uses, so fill them in for an exact amount.
 3. Click **Save**.
 
+<figure><img src="../.gitbook/assets/web-vehicles.png" alt="Vehicles with business miles for the year, the Primary label and a missing odometer reading"><figcaption><p>Your vehicles</p></figcaption></figure>
+
 Depending on your country, you also see:
 
 * **Placed in service**: the day you started using the vehicle for work.

@@ -15,6 +15,8 @@ Open **Setup** > **Purposes**.
 3. If a client or employer pays you a rate of their own, enter it in **Own rate**. It's used only in the report for this purpose. Your tax amounts always use the official rate.
 4. Click **Add purpose**.
 
+<figure><img src="../.gitbook/assets/web-purposes.png" alt="Purposes with their miles this year, and the official rates below"><figcaption><p>Your purposes</p></figcaption></figure>
+
 Or click one of the suggestions under the form, for example **Customer Visit**.
 
 ## Use a purpose

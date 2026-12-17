@@ -45,6 +45,8 @@ Open **Setup** > **Rules** to see what your rules did in the last 7 days and eve
 
 Working hours classify drives that start and end within the hours you set, for example Monday to Friday, 9 AM to 5 PM, as **Business**.
 
+<figure><img src="../.gitbook/assets/web-working-hours.png" alt="The Rules page: place rules, and working hours by day with Add hours and Classify drives by working hours"><figcaption><p>Rules and working hours</p></figcaption></figure>
+
 1. Open **Setup** > **Rules** and turn on **Classify drives by working hours**.
 2. Click **Add hours**, choose the **Day**, **From** and **To**, the **Category**, and if you want, a **Purpose**.
 3. Repeat for each workday.

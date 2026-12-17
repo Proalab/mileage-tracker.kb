@@ -19,6 +19,8 @@ You see 10 days at a time. Click **Load more** at the bottom for the next 10.
 
 Each unclassified drive has two buttons: the briefcase makes it **Business**, the house makes it **Personal**. If your country has more categories, the house opens a menu with them. Made a mistake? Click **Undo** in the message that appears.
 
+<figure><img src="../.gitbook/assets/web-drives-unclassified.png" alt="The Unclassified tab of Drives with a rule suggestion and a day of drives with Business and Personal buttons"><figcaption><p>The Unclassified tab</p></figcaption></figure>
+
 To change the category of a classified drive, click its category.
 
 To classify many drives at once:
@@ -40,7 +42,9 @@ When you've marked four drives at the same place the same way within 30 days, Mi
 
 Click a drive to open it on the right. Use **‹** and **›** to go to the previous or next drive. Every change is saved right away.
 
-* **Map**: the route. **Points** shows the GPS points your iPhone recorded, kept for 30 days.
+<figure><img src="../.gitbook/assets/web-drive-open.png" alt="A drive open on the right: its route on the map, start and end with Save place, time, distance and category"><figcaption><p>A drive open on the right</p></figcaption></figure>
+
+* **Route**: the drive on the map. **Points** shows the GPS points your iPhone recorded, kept for 30 days.
 * **From** and **To**: the addresses. Click **Save place** to save an address as a place, so drives there show its name. [More about places](places-and-rules.md)
 * **Time**, **Distance** and **Amount**. Point at the **i** next to the amount to see how it was worked out.
 * **Category** and **Purpose**. If a rule set the category, you see which one, for example **Set by working hours**.
@@ -61,6 +65,8 @@ When your iPhone noticed driving that MileView didn't record, it shows under the
 
 * Click **Add drive** to put it in your log. It's added between where your previous drive ended and your next one started.
 * Click **Not a drive** if you didn't drive.
+
+<figure><img src="../.gitbook/assets/web-drives-missed.png" alt="The Missed tab with missed drives and the Add drive and Not a drive buttons"><figcaption><p>The Missed tab</p></figcaption></figure>
 
 If a missed drive started and ended at the same place, or MileView doesn't know where it went, add it in the app, where you can choose the place you went to. Missed drives stay for 7 days. [More about missed drives](../missed-drives.md)
 

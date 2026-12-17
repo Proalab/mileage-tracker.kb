@@ -14,6 +14,8 @@ description: Your tax year on one page, and what to finish before you file
 * **By purpose**: distance and amount for each purpose.
 * **Unclassified**: the first drives waiting for a category, with **Business** and **Personal** buttons. Click **See all** to open them all on **Drives**.
 
+<figure><img src="../.gitbook/assets/web-home.png" alt="Home on the web dashboard: business deduction, miles by month and the Before you file list"><figcaption><p>Home: your tax year at a glance</p></figcaption></figure>
+
 If you haven't chosen your country yet, Home shows your distance only. Choose it on [Tax](tax-settings.md).
 
 ## Before you file

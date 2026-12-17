@@ -13,6 +13,8 @@ Open **Setup** > **Tax**. These settings decide which official rate MileView use
 * **How you claim mileage**: **Self-employed**, **Reimbursed by employer** or **Employee**. If your employer pays you back, choose that.
 * **Rate for Business drives**: only in countries with two rates to choose from.
 
+<figure><img src="../.gitbook/assets/web-tax.png" alt="Tax settings: country, the start of the tax year and how you claim mileage"><figcaption><p>Country and tax year</p></figcaption></figure>
+
 Click **Save**. MileView asks to recalculate the amounts of this and the last tax year: click **Save and recalculate**. Reports you've filed or sent keep their amounts.
 
 {% hint style="warning" %}
