@@ -23,7 +23,7 @@ MileView creates both files: the PDF and the CSV.
 
 The PDF is a **Mileage Log** with a row for each drive: date, time, from, to, distance, category, purpose, vehicle, amount, parking, tolls and notes. The report also shows the totals. The CSV has the same drives, one row per drive, for a spreadsheet or your accountant.
 
-<figure><img src=".gitbook/assets/iphone-report.png" alt="A report with its totals by category, the PDF and CSV files and Mark as Filed with Tax Return" width="188"><figcaption><p>A report</p></figcaption></figure>
+<div><figure><img src=".gitbook/assets/iphone-report.png" alt="A report with its totals by category, the PDF and CSV files and Mark as Filed with Tax Return" width="188"><figcaption><p>A report</p></figcaption></figure> <figure><img src=".gitbook/assets/iphone-report-pdf.png" alt="The PDF of a report: the Mileage log with its totals, by category, by vehicle, and the journal of drives" width="188"><figcaption><p>The PDF</p></figcaption></figure></div>
 
 **Before You File** lists what could make the report better, for example unclassified drives or a missing odometer reading. None of it stops you from filing the report.
 
@@ -39,4 +39,6 @@ If you change drives after creating the files, tap **Update Files**.
 
 ## After you file or send it
 
-Mark the report, for example **Mark as Filed with Tax Return**. A filed report keeps its drives and amounts as they were, even if you change drives or the rates change later. If you need to, tap **Withdraw** to take the mark back.
+Open the report and tap **Mark as Filed with Tax Return**, **Mark as Submitted to Employer** or **Mark as Sent**, depending on the report. The report keeps its totals and files as they were that day. You can still edit the drives of its period: if they change, the report says so. To include the changes, tap **Withdraw**, update the files and mark the report again.
+
+<div><figure><img src=".gitbook/assets/iphone-mark-filed.png" alt="The question Mark this report as filed with tax return?, with what it keeps" width="188"><figcaption><p>Mark the report</p></figcaption></figure> <figure><img src=".gitbook/assets/iphone-report-filed.png" alt="A report marked Filed with Tax Return on Dec 17, 2026, with Withdraw" width="188"><figcaption><p>A filed report</p></figcaption></figure></div>

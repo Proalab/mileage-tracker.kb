@@ -27,11 +27,17 @@ Pull down to refresh. Tap the **Drives** tab again to jump to the top.
 
 The row above the list says what you're looking at, with the totals of the period. Tap **Show All** to go back.
 
+<div><figure><img src=".gitbook/assets/iphone-period-menu.png" alt="The period menu: Last 7 Days, Last 30 Days, This Month, Last Month, Last Quarter, Custom Range and Jump to Date" width="300"><figcaption><p>Period</p></figcaption></figure> <figure><img src=".gitbook/assets/iphone-filter-menu.png" alt="The filter menu: All Drives, Business, Personal, Commute, Medical, Charity, Moving and Unclassified" width="300"><figcaption><p>Filter</p></figcaption></figure></div>
+
+<figure><img src=".gitbook/assets/iphone-period-row.png" alt="The row for Last 30 Days: 204 drives, 477 miles, the amount, 96% classified and Show All" width="300"><figcaption><p>The totals of the period</p></figcaption></figure>
+
 The **Summary** tab opens a month the same way: tap the month.
 
 ## Search
 
 Tap **Search** and type an address or a purpose name. MileView searches the last two years. Tap a drive to open it. Notes aren't searched in the app; on the [web dashboard](web-dashboard/drives.md#find-drives) they are.
+
+<figure><img src=".gitbook/assets/iphone-search.png" alt="Search with Lincoln typed in, and the drives from or to Lincoln Blvd" width="188"><figcaption><p>Search</p></figcaption></figure>
 
 ## The map of the day
 
@@ -55,7 +61,9 @@ The card shows the distance and the time of the drive, then:
 * How the drive was recorded, for example **Matched to roads** or **Added manually · distance by route**.
 * **History**: every change to the drive, made in the app, on the web or by your rules.
 
-<figure><img src=".gitbook/assets/iphone-drive-card.png" alt="The drive card: start and end with their times, Business and Personal, Purpose and Vehicle" width="300"><figcaption><p>The drive card</p></figcaption></figure>
+<div><figure><img src=".gitbook/assets/iphone-drive-card.png" alt="The top of a drive card: From and To with their times, the Deduction, Business and Personal, Purpose, Always Business and Vehicle" width="300"><figcaption><p>The drive card</p></figcaption></figure> <figure><img src=".gitbook/assets/iphone-drive-card-lower.png" alt="The lower part of a drive card: Notes, Parking, Tolls, Matched to roads, when it was recorded, and History" width="300"><figcaption><p>Further down the card</p></figcaption></figure></div>
+
+<figure><img src=".gitbook/assets/iphone-history.png" alt="History of a drive: Category changed from Unclassified to Business in the app" width="300"><figcaption><p>History</p></figcaption></figure>
 
 Each change is saved in your account right away, so you need an internet connection to classify or edit a drive.
 
@@ -66,3 +74,5 @@ Only for drives you added by hand: tap **…** > **Edit Drive**. The places and 
 ## Delete a drive
 
 Tap **…** > **Delete Drive**, or swipe the drive left in the list and tap **Delete**. Its route, distance and times are gone from your log and reports. This can't be undone.
+
+<figure><img src=".gitbook/assets/iphone-drive-menu.png" alt="The … menu of a drive card open on Delete Drive" width="300"><figcaption><p>Delete Drive in the … menu</p></figcaption></figure>
