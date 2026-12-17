@@ -32,6 +32,10 @@ At the top of the page, **N unclassified drives** with **Classify** shows every 
 
 When you've marked four drives at the same place the same way within 30 days, MileView offers a rule, for example **Always Business**. Click it, and future drives there get that category. Click **Not now** to skip. [More about rules](places-and-rules.md#rules)
 
+{% hint style="warning" %}
+**A tip from us:** open the **Unclassified** tab and press **B** or **P** for each drive. When you classify a drive you've opened there, the next unclassified one opens by itself.
+{% endhint %}
+
 ## Open a drive
 
 Click a drive to open it on the right. Use **‹** and **›** to go to the previous or next drive. Every change is saved right away.

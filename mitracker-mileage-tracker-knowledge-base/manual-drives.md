@@ -19,8 +19,8 @@ If the drive started and ended at the same place, for example a round trip from 
 
 A drive you add has no category yet. Classify it on its card, or leave it to your [rules](drives-classification/automatic-drives-classification-and-classification-rules.md). The drive gets your primary vehicle.
 
-{% hint style="info" %}
-Before you add a drive by hand, check the **Missed** section at the top of the **Drives** screen. MileView may already have found the drive: tap **Add Drive** there.
+{% hint style="warning" %}
+**A tip from us:** before you add a drive by hand, check the **Missed** section at the top of the **Drives** screen. MileView may already have found the drive: tap **Add Drive** there.
 {% endhint %}
 
 ## Edit a drive

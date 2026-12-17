@@ -19,7 +19,7 @@ Open **Settings** > **Classification** and turn off **Weekly Reminder**.
 Open the iPhone **Settings** app > **Notifications** > **MileView** and turn off **Allow Notifications**.
 
 {% hint style="warning" %}
-Without notifications, you won't know when MileView stops recording until you open the app, and drives can be lost in the meantime. We recommend keeping them on.
+**A tip from us:** keep notifications on. Without them, you won't know when MileView stops recording until you open the app, and drives can be lost in the meantime.
 {% endhint %}
 
 ## Notifications don't come

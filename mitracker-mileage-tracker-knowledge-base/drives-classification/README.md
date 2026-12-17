@@ -32,6 +32,10 @@ A purpose that your drives already use can't be deleted, only hidden. You can sh
 
 Save your places and working hours, and MileView classifies drives for you. [How it works](automatic-drives-classification-and-classification-rules.md)
 
+{% hint style="warning" %}
+**A tip from us:** classify once a week, when the Monday reminder comes. A week of drives takes a minute, and you still remember where you went.
+{% endhint %}
+
 ## Weekly reminder
 
 On Monday mornings, MileView reminds you if drives are waiting to be classified. To turn it off, open **Settings** > **Classification** > **Weekly Reminder**.

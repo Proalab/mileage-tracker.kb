@@ -20,7 +20,11 @@ MileView names the place after the business or the street. To rename it, open it
 
 Open the place and tap **Edit** to change its **Name**, **Notes**, **Address** and **Radius**.
 
-The radius is how close to the address a drive has to start or end to count as at this place. It's 150 m (about 490 ft) at first and can be from 50 m to 1,000 m. Make it bigger for a large site, such as a warehouse or a hospital, and smaller when two of your places are close to each other.
+The radius is how close to the address a drive has to start or end to count as at this place. It's 150 m (about 490 ft) at first and can be from 50 m to 1,000 m.
+
+{% hint style="warning" %}
+**A tip from us:** make the radius bigger for a large site, such as a warehouse, a hospital or a campus, and smaller when two of your places are close to each other.
+{% endhint %}
 
 ## Add a rule
 

@@ -27,6 +27,10 @@ The button shows **Paused**. While it's paused, MileView doesn't record drives, 
 
 To record again before the pause ends, tap **Paused** and choose **Auto-record**, or tap **Resume Auto-record** on the banner.
 
+{% hint style="warning" %}
+**A tip from us:** pause before every ride as a passenger: in a taxi, on a bus or in a friend's car. Your iPhone can't tell that you're not the one driving.
+{% endhint %}
+
 ## Manual recording
 
 Use manual recording when you want a stretch of driving with many stops, such as a work shift, to be one drive:

@@ -34,7 +34,11 @@ Some reports need the odometer at the start and the end of your tax year, for ex
 
 1. Open the vehicle.
 2. Under **Odometer**, tap **Start of year** or **End of year**.
-3. Type the number the odometer shows and tap **Done**. A service receipt or a photo of the dashboard helps if you missed the day.
+3. Type the number the odometer shows and tap **Done**.
+
+{% hint style="warning" %}
+**A tip from us:** take a photo of the odometer on the first and the last day of your tax year. If you missed the day, a service receipt or an inspection report helps.
+{% endhint %}
 
 For a vehicle you got during the year, the start is the reading on the day you got it. The miles or kilometres follow your setting in **Settings** > **Units & Region**.
 

@@ -16,7 +16,7 @@ Open **Setup** > **Tax**. These settings decide which official rate MileView use
 Click **Save**. MileView asks to recalculate the amounts of this and the last tax year: click **Save and recalculate**. Reports you've filed or sent keep their amounts.
 
 {% hint style="warning" %}
-Moving to another country? First create a report for your drives so far and mark it as filed. The report keeps their amounts in the country you drove them in.
+**A tip from us:** moving to another country? First create a report for your drives so far and mark it as filed. The report keeps their amounts in the country you drove them in.
 {% endhint %}
 
 ## A few details for your country

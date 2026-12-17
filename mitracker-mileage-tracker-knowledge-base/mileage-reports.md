@@ -23,6 +23,10 @@ The PDF is a **Mileage Log** with a row for each drive: date, time, from, to, di
 
 **Before You File** lists what could make the report better, for example unclassified drives or a missing odometer reading. None of it stops you from filing the report.
 
+{% hint style="warning" %}
+**A tip from us:** before you file, open **Summary** and go through **Before You File**. Every step there makes your total more exact or your report more complete. [More](summary-and-before-you-file.md)
+{% endhint %}
+
 ## Share a report
 
 Open the report and tap the PDF or the CSV to view it or send it.
