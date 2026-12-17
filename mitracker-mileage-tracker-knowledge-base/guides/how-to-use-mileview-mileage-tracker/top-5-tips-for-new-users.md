@@ -18,7 +18,7 @@ On Monday mornings, MileView reminds you of drives waiting to be classified. A s
 
 ## 4. Pause when you're a passenger
 
-Your iPhone can't tell whether you're driving or riding. Before a ride on a bus, in a taxi or in someone else's car, tap **Auto** on the **Drives** screen and choose **Pause**. [More](../../understanding-manual-and-automatic-tracking.md)
+Your iPhone can't tell whether you're driving or riding. Before a ride on a bus, in a taxi or in someone else's car, tap **Auto-record** on the **Drives** screen, choose **Pause** and how long. [More](../../understanding-manual-and-automatic-tracking.md)
 
 ## 5. Check the Missed section
 

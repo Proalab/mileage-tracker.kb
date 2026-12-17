@@ -23,7 +23,7 @@ To check everything at once, open **Settings** > **Drive Detection** in MileView
 
 ## When something is wrong
 
-The **Auto** button at the top of the **Drives** screen turns red with a warning sign, and a banner under the title says what's wrong, for example **Precise Location Is Off** or **Background App Refresh Is Off**. Tap **Fix in Settings** to open the right iPhone setting. MileView also sends you a notification about it, at most once a day.
+The **Auto-record** button at the top of the **Drives** screen turns red with a warning sign, and a banner under the title says what's wrong, for example **Precise Location Is Off** or **Background App Refresh Is Off**. Tap **Fix in Settings** to open the right iPhone setting. MileView also sends you a notification about it, at most once a day.
 
 ## Habits that help
 

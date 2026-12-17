@@ -1,12 +1,12 @@
 ---
-description: Auto, Pause and manual recording
+description: Auto-record, Pause and manual recording
 ---
 
 # Understanding manual and automatic tracking
 
 MileView records drives in one of three ways. You switch between them on the **Drives** screen.
 
-## Auto
+## Auto-record
 
 By default, MileView detects drives on its own: there's no start button and no app to open.
 
@@ -18,9 +18,14 @@ By default, MileView detects drives on its own: there's no start button and no a
 
 ## Pause
 
-When you don't want MileView to record, for example on a ride as a passenger or on vacation, tap the **Auto** button (top right of the **Drives** screen) and choose **Pause**. The button shows **Paused**.
+When you don't want MileView to record, for example on a ride as a passenger or on vacation:
 
-While detection is paused, MileView doesn't record drives, doesn't look for missed drives and doesn't warn you about drive detection. The pause stays on until you turn it off, even if you restart your iPhone. To turn detection back on, tap **Paused** and choose **Auto**.
+1. Tap **Auto-record** at the top right of the **Drives** screen.
+2. Choose **Pause**, then how long: **For 1 Hour**, **Until Tomorrow** or **Until I Turn It Back On**.
+
+The button shows **Paused**. While it's paused, MileView doesn't record drives, and driving during the pause doesn't show up later under **Missed**. If you drove while paused, a **Recording Is Paused** banner tells you how many times.
+
+To record again before the pause ends, tap **Paused** and choose **Auto-record**, or tap **Resume Auto-record** on the banner.
 
 ## Manual recording
 
@@ -30,7 +35,7 @@ Use manual recording when you want a stretch of driving with many stops, such as
 2. Drive as usual. Stops don't end the recording. A panel above the tabs shows the time and the miles.
 3. When you're done, tap **Stop** on the panel, or **+** > **Stop Recording**.
 
-In your log, this drive shows as **Shift**. After you stop, MileView goes back to detecting drives on its own. Starting a recording also turns off a pause.
+While it records, the drive at the top of the **Drives** screen shows **Shift**. After you stop, MileView goes back to detecting drives on its own. Starting a recording also turns off a pause.
 
 If you forget to stop: after an hour without movement, MileView asks **Still recording?**. After 3 hours without movement, it stops by itself, and the drive ends where you last moved.
 

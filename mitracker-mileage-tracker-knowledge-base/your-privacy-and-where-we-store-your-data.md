@@ -16,7 +16,7 @@ We do not sell your data or share it with third parties for their own marketing.
 
 ## Pausing drive detection
 
-There are times when you don't want MileView to record your drives. On the **Drives** screen, tap the **Auto** button (top right) and choose **Pause**: MileView stops detecting drives, and the button shows **Paused**. To turn detection back on, tap it again and choose **Auto**.
+There are times when you don't want MileView to record your drives. On the **Drives** screen, tap **Auto-record** (top right), choose **Pause** and how long: MileView stops recording drives, and the button shows **Paused**. To record again, tap it and choose **Auto-record**.
 
 ## Deleting your account
 

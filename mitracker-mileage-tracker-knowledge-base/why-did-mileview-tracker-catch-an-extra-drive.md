@@ -8,7 +8,7 @@ A bus, a taxi or a friend's car looks the same to your iPhone as your own car, s
 
 **Solution:**
 
-Before a ride you don't need in your log, pause drive detection: on the **Drives** screen, tap the **Auto** button (top right) and choose **Pause**. When you're back behind the wheel, tap **Paused** and choose **Auto**. While detection is paused, MileView doesn't record drives and doesn't warn you about it.
+Before a ride you don't need in your log, pause drive detection: on the **Drives** screen, tap **Auto-record** (top right), choose **Pause** and how long, for example **For 1 Hour**. When you're back behind the wheel, tap **Paused** and choose **Auto-record**. While recording is paused, MileView doesn't record drives.
 
 ## Your account is signed in on two iPhones
 
