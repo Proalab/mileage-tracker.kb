@@ -4,7 +4,7 @@ description: Working hours, places and rules
 
 # Automatic drives classification and classification rules
 
-MileView can classify your drives for you, by your working hours and by the places you drive to and from.
+MileView can classify your drives for you, by your working hours and by the places you drive to and from. Step-by-step guides: [Saved places](../saved-places.md) and [Working hours](../working-hours.md).
 
 ## Working hours
 
