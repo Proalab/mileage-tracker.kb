@@ -10,6 +10,8 @@ Rules classify new drives for you, so you only look at the drives no rule covers
 
 Open **Setup** > **Places**.
 
+<figure><img src="../.gitbook/assets/web-places.png" alt="The Places page: Home with no rule, and Storage with the rule From or to here: Business, 2 earlier drives that fit it and Apply"><figcaption><p>Places, one with a rule</p></figcaption></figure>
+
 ### Add a place
 
 1. Click **Add place**.

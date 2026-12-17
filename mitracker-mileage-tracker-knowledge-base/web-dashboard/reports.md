@@ -18,6 +18,8 @@ A report is your mileage log for a period: every drive with its date, places, di
 
 You can create as many reports as you like, and their periods can overlap.
 
+<figure><img src="../.gitbook/assets/web-reports.png" alt="The Reports page: the days each report covers on a timeline, and the list with period, type, status, files and amount"><figcaption><p>Reports</p></figcaption></figure>
+
 ## Check it before you file
 
 The report page lists what can make it more accurate under **Before you file**, with **Show** links: unclassified drives, business drives with no purpose or vehicle, estimated amounts, missing odometer readings and more. You can create the files either way.
@@ -38,6 +40,8 @@ MileView doesn't send reports for you: download the file and send it yourself.
 When you've filed or sent the report, click **Mark as filed with tax return**, **Mark as submitted to employer** or **Mark as sent**. The button depends on how you claim mileage and on the type of report.
 
 A filed report keeps its totals and files as they were. You can still edit the drives in it, and the report tells you if they changed. To include the changes, click **Withdraw**: the report goes back to a draft and you create its files again.
+
+<figure><img src="../.gitbook/assets/web-report.png" alt="A report filed with tax return: After filing, Download PDF and Download CSV, Withdraw, and a preview of the PDF"><figcaption><p>A filed report</p></figcaption></figure>
 
 ## Delete a report
 
